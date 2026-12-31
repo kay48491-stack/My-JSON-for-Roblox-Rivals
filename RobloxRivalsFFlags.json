@@ -1,5 +1,5 @@
 {
-  "DFIntTaskSchedulerTargetFps": "180",
+  "DFIntTaskSchedulerTargetFps": "200",
   "FIntRuntimeMaxNumOfThreads": "32",
   "FFlagTaskSchedulerLimitTargetFpsTo2402": "False",
   "FFlagDisablePostFx": "True",
